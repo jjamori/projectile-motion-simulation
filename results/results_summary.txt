@@ -1,0 +1,18 @@
+PROJECTILE MOTION RESULTS
+Model parameters: mass = 0.2 kg; gravity = 9.81 m/s²; drag coefficient = 0.05 kg/s;
+initial speed = 30 m/s; launch angle = 45°; time step = 0.001 s.
+Numerical method: Euler's method.
+
+WITH AIR RESISTANCE
+Maximum height: 17.027431 m
+Horizontal range: 51.616471 m
+Flight time: 3.748628 s
+
+WITHOUT AIR RESISTANCE
+Maximum height: 22.946388 m
+Horizontal range: 91.764332 m
+Flight time: 4.325812 s
+
+POSITION AT t = 2.35 s (with air resistance)
+Horizontal distance: 37.702310 m
+Vertical distance: 15.229715 m
